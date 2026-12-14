@@ -34,20 +34,44 @@ export default function TradeLicenseRenewalProcessCompliancePage() {
       readingTime="8 min read"
       authorName="Merrafilings Municipal Advisory Desk"
     >
-      {/* Intro Box */}
-      <div className="bg-emerald-50/60 border border-emerald-200/80 rounded-2xl p-6 sm:p-7">
-        <p className="text-base sm:text-[17px] text-slate-800 leading-relaxed font-normal">
-          Maintaining an active, unexpired <strong className="font-semibold text-slate-900">Trade License</strong> is an ongoing statutory requirement for every operating enterprise in India. Because trade licenses are typically issued on a financial-year basis, failure to renew before the statutory cut-off triggers automatic fines, daily compounding interest, and immediate vulnerability to municipal enforcement audits. This guide provides an actionable roadmap to streamline your annual trade license renewal with zero business disruption.
+      {/* Intro Overview */}
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
+          Maintaining an active, unexpired <strong className="font-semibold text-slate-900">Trade License</strong> is an ongoing statutory requirement for every operating enterprise in India. Because trade licenses are typically issued on a financial-year basis, failure to renew before the statutory cut-off triggers automatic fines, daily compounding interest, and immediate vulnerability to municipal enforcement audits.
+        </p>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          This comprehensive guide provides an actionable roadmap to streamline your annual municipal trade license renewal, avoid punitive enforcement notices, and secure uninterrupted commercial operations.
         </p>
       </div>
 
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Key Renewal Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Standard Validity</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">1 Financial Year (Apr-Mar)</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Statutory Window</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">Feb 15 – Mar 31</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Late Penalty</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">25% - 100% Surcharge</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Section 1: Why Timely Renewal is Crucial */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Clock className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>The Critical Importance of Timely Trade License Renewal</span>
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          The Critical Importance of Timely Trade License Renewal
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           In most states across India (including Maharashtra, Karnataka, Tamil Nadu, Delhi, Telangana, and West Bengal), municipal trade licenses remain valid from April 1 to March 31 of each financial year. Prioritizing renewal well before expiration ensures:
         </p>
 
@@ -75,10 +99,9 @@ export default function TradeLicenseRenewalProcessCompliancePage() {
       </section>
 
       {/* Section 2: Step-by-Step Trade License Renewal Process */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <RefreshCw className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>The 6-Step Municipal Renewal Workflow</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          The 6-Step Municipal Renewal Workflow
         </h2>
         <div className="space-y-3.5">
           <div className="p-5 rounded-xl border border-slate-200 bg-white shadow-2xs">
@@ -156,10 +179,9 @@ export default function TradeLicenseRenewalProcessCompliancePage() {
       </section>
 
       {/* Section 3: Essential Documents for Renewal */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <FileText className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Documents Required for Renewal</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Documents Required for Renewal
         </h2>
         <div className="overflow-x-auto rounded-xl border border-slate-200">
           <table className="w-full text-left text-xs sm:text-sm text-slate-700">
@@ -197,19 +219,18 @@ export default function TradeLicenseRenewalProcessCompliancePage() {
       </section>
 
       {/* Section 4: Common Renewal Challenges and Solutions */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <AlertTriangle className="w-6 h-6 text-amber-500 shrink-0" />
-          <span>Troubleshooting Common Renewal Hurdles</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Troubleshooting Common Renewal Hurdles
         </h2>
         <div className="space-y-3">
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 className="font-semibold text-sm text-slate-900 mb-1">Challenge 1: Portal Inability to Find Old License Number</h3>
             <p className="text-xs sm:text-sm text-slate-700">
               <strong>Solution:</strong> As municipal corporations migrate legacy offline records to new GIS-based portals, older manual license numbers often require manual mapping against the property tax SAS/Khata number. Merrafilings municipal executives liaise with ward data officers to link your historical file.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 className="font-semibold text-sm text-slate-900 mb-1">Challenge 2: Landlord Delays in Paying Property Tax</h3>
             <p className="text-xs sm:text-sm text-slate-700">
               <strong>Solution:</strong> Commercial leases should explicitly contract that the landlord must furnish the property tax receipt at least 45 days before the trade license renewal deadline. If arrears exist, tenants can seek municipal approval to adjust payment against commercial rent.
@@ -219,10 +240,9 @@ export default function TradeLicenseRenewalProcessCompliancePage() {
       </section>
 
       {/* FAQ */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <HelpCircle className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Frequently Asked Questions</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Frequently Asked Questions
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl border border-slate-200 bg-white">

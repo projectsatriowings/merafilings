@@ -17,6 +17,7 @@ import {
   Scale,
   MapPin,
   Check,
+  Sparkles,
 } from "lucide-react";
 
 export const metadata = {
@@ -35,20 +36,44 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       readingTime="8 min read"
       authorName="Merrafilings Municipal Advisory Desk"
     >
-      {/* Intro Box */}
-      <div className="bg-emerald-50/60 border border-emerald-200/80 rounded-2xl p-6 sm:p-7">
-        <p className="text-base sm:text-[17px] text-slate-800 leading-relaxed font-normal">
-          Securing an official <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is one of the most critical regulatory milestones when launching a commercial establishment in India. Issued under state-specific Municipal Corporation Acts, a trade license certifies that your business premises comply with local health, fire safety, environmental zoning, and structural norms. Operating without a valid license exposes business owners to steep daily penalties, premises sealing, and disconnection of civic amenities.
+      {/* Intro Overview */}
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
+          Securing an official <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is one of the most critical regulatory milestones when launching a commercial establishment in India. Issued under state-specific Municipal Corporation Acts, a trade license certifies that your business premises comply with local health, fire safety, environmental zoning, and structural norms.
+        </p>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          Operating without a valid license exposes business owners to steep daily penalties, premises sealing, and disconnection of civic amenities. This guide provides a clear roadmap to obtain your trade license smoothly.
         </p>
       </div>
 
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Key Licensing Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Governing Authority</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Urban Local Body (ULB)</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Processing Window</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">7 - 15 Working Days</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Standard Validity</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Annual (Renewable)</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Section 1: Understanding the Municipal Trade License */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Building className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Understanding the Trade License: Statutory Framework</span>
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Understanding the Trade License: Statutory Framework
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           A Trade License is a statutory certificate granted by the local municipal authority—such as a Municipal Corporation (Mahanagar Palika), Municipal Council (Nagar Palika), or Town Panchayat—permitting a business to carry out designated commercial, manufacturing, or service activities at a specified physical address. Unlike a company incorporation certificate or GST registration (which are issued by Central/State finance authorities), a Trade License is strictly localized to verify that your business operations do not constitute a public nuisance or hazard to neighboring residents.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
@@ -68,10 +93,9 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       </section>
 
       {/* Section 2: Step-by-Step Procedure to Obtain a Trade License Easily */}
-      <section className="space-y-6">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Step-by-Step Process to Obtain a Trade License</span>
+      <section className="space-y-6 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Step-by-Step Process to Obtain a Trade License
         </h2>
         <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
           While municipal procedures vary across jurisdictions (e.g., BMC in Mumbai, MCD in Delhi, BBMP in Bengaluru, GCC in Chennai), the standardized application workflow involves six sequential stages:
@@ -153,12 +177,11 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       </section>
 
       {/* Section 3: Essential Documents Checklist */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <FileText className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Document Checklist for Quick Approval</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Document Checklist for Quick Approval
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Having verified, unexpired documents prepared prior to filing eliminates 95% of municipal objections:
         </p>
         <div className="overflow-x-auto rounded-xl border border-slate-200">
@@ -202,25 +225,24 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       </section>
 
       {/* Section 4: Proactive Solutions to Common Licensing Obstacles */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <AlertTriangle className="w-6 h-6 text-amber-500 shrink-0" />
-          <span>Common Roadblocks and How to Overcome Them</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Common Roadblocks and How to Overcome Them
         </h2>
         <div className="space-y-3">
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <div className="font-semibold text-sm text-slate-900 mb-1">Issue 1: Property Tax Arrears on Leased Premises</div>
             <p className="text-xs sm:text-sm text-slate-700">
               <strong>Solution:</strong> Prior to signing commercial lease agreements, verify with the municipal ward revenue office that all previous property tax assessments and solid waste management charges are cleared by the landlord.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <div className="font-semibold text-sm text-slate-900 mb-1">Issue 2: Commercial Operation in Pure Residential Zones</div>
             <p className="text-xs sm:text-sm text-slate-700">
               <strong>Solution:</strong> Verify city zoning master plans before finalizing commercial leases. Most municipal corporations restrict retail or manufacturing in &quot;Pure Residential (R1)&quot; zones unless allowed under mixed-use commercial road notifications.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <div className="font-semibold text-sm text-slate-900 mb-1">Issue 3: Mismatch in Applicant Name & Electricity Bill</div>
             <p className="text-xs sm:text-sm text-slate-700">
               <strong>Solution:</strong> Always include a supporting owner NOC and property tax linkage showing the landlord&apos;s connection to the consumer number on the utility bill.
@@ -230,12 +252,12 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       </section>
 
       {/* Section 5: Why Apply through Merrafilings */}
-      <section className="p-6 rounded-2xl bg-slate-900 text-white space-y-4">
-        <h2 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
+      <section className="mt-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1F1646] to-[#2A1E5C] text-white space-y-4">
+        <h2 className="text-lg sm:text-xl font-medium text-white flex items-center gap-2">
           <ShieldCheck className="w-5 h-5 text-emerald-400" />
           <span>Why Businesses Choose Merrafilings for Municipal Licensing</span>
         </h2>
-        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
           Municipal licensing involves navigating disparate state bylaws, ward-level documentation variances, and inspector inquiries. Merrafilings takes the stress off your team:
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm pt-2">
@@ -259,10 +281,9 @@ export default function GetTradeLicenseEasilyEfficientlyPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <HelpCircle className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Frequently Asked Questions</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Frequently Asked Questions
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl border border-slate-200 bg-white">

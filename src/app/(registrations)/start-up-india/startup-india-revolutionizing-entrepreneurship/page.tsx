@@ -48,26 +48,43 @@ export default function StartupIndiaRevolutionizingPage() {
       authorName="Merrafilings Corporate Advisory Team"
     >
       {/* Intro Overview */}
-      <section className="space-y-4">
-        <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
           The <strong className="font-semibold text-slate-900">Startup India initiative</strong>, launched by the Government of India, marks a historic milestone in transforming the country into a global hub for innovation, venture creation, and high-growth enterprise. Designed to dismantle bureaucratic hurdles and foster a dynamic startup ecosystem, this flagship program provides early-stage ventures with institutional capital access, multi-year statutory tax exemptions, subsidised intellectual property rights protection, and accelerated public procurement channels.
         </p>
-        <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-          In an economy as dynamic and rapidly expanding as India&apos;s, nurturing homegrown startups is paramount to catalyzing GDP growth, generating millions of skilled employment opportunities, and driving long-term economic sovereignty. From tier-1 metropolises to burgeoning entrepreneurial ecosystems across tier-2 and tier-3 cities, the Startup India framework empowers founders to convert transformative concepts into scalable, sustainable enterprises.
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          From tier-1 metropolises to burgeoning entrepreneurial ecosystems across tier-2 and tier-3 cities, the Startup India framework empowers founders to convert transformative concepts into scalable, sustainable enterprises.
         </p>
-      </section>
+      </div>
+
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Startup India Key Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Nodal Department</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">DPIIT, Govt. of India</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Tax Holiday</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">3 Years (Sec 80-IAC)</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">IP Rebates</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">80% Patent / 50% TM</strong>
+          </div>
+        </div>
+      </div>
 
       {/* Strategic Pillars Grid */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm">
-            01
-          </div>
-          <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-            Understanding Startup India &amp; Its Core Objectives
-          </h2>
-        </div>
-        <p className="text-sm text-slate-600 leading-relaxed">
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Understanding Startup India &amp; Its Core Objectives
+        </h2>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Startup India&apos;s overarching mandate is to cultivate an enabling operating environment for new ventures by providing institutional funding, expert mentorship, industry-academia linkages, and massive procedural simplification. Administered primarily under the <strong className="font-medium text-slate-800">Department for Promotion of Industry and Internal Trade (DPIIT)</strong> within the Ministry of Commerce and Industry, the framework addresses the critical bottlenecks faced during the venture lifecycle.
         </p>
 

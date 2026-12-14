@@ -50,26 +50,43 @@ export default function MsmeBenefitsForStartupsPage() {
       authorName="Merrafilings MSME &amp; Corporate Advisory Desk"
     >
       {/* Intro Overview */}
-      <section className="space-y-4">
-        <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
           In India&apos;s fiercely competitive business landscape, many founders assume they must choose between being a &quot;Startup&quot; or an &quot;MSME&quot;. In reality, the two frameworks are complementary: a venture incorporated as a Private Limited Company or LLP can secure <strong className="font-semibold text-slate-900">DPIIT Startup India recognition</strong> while simultaneously registering as an <strong className="font-semibold text-slate-900">MSME (Micro, Small, and Medium Enterprise) via Udyam</strong>.
         </p>
-        <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-          Holding both credentials unlocks a formidable dual-engine advantage. While Startup India delivers 3-year tax holidays under Section 80-IAC and IP fee rebates, MSME registration provides immediate institutional debt access via CGTMSE, statutory 45-day payment protection under the MSMED Act, and priority sector bank lending. Below, we examine the core MSME benefits that can accelerate your startup&apos;s growth trajectory.
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          Holding both credentials unlocks a formidable dual-engine advantage. While Startup India delivers 3-year tax holidays under Section 80-IAC and IP fee rebates, MSME registration provides immediate institutional debt access via CGTMSE, statutory 45-day payment protection under the MSMED Act, and priority sector bank lending.
         </p>
-      </section>
+      </div>
+
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Dual Startup-MSME Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Debt Guarantee</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">CGTMSE Collateral-Free</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Delayed Payment</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">45-Day Statutory Protection</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Interest Subvention</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">1% - 2% Rebate on Loans</strong>
+          </div>
+        </div>
+      </div>
 
       {/* Revised MSME Classification Table */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm">
-            01
-          </div>
-          <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-            Revised Composite MSME Classification Thresholds
-          </h2>
-        </div>
-        <p className="text-sm text-slate-600 leading-relaxed">
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Revised Composite MSME Classification Thresholds
+        </h2>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Under the official composite criteria notified by the Ministry of MSME, enterprises are categorized based on dual thresholds of investment in plant &amp; machinery/equipment and annual turnover:
         </p>
 

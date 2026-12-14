@@ -36,20 +36,44 @@ export default function ComprehensiveGuideToTradeLicenses2023Page() {
       readingTime="10 min read"
       authorName="Merrafilings Municipal Advisory Desk"
     >
-      {/* Intro Box */}
-      <div className="bg-emerald-50/60 border border-emerald-200/80 rounded-2xl p-6 sm:p-7">
-        <p className="text-base sm:text-[17px] text-slate-800 leading-relaxed font-normal">
-          For entrepreneurs launching or scaling a venture in India, securing an official <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is not merely an administrative checkbox—it is a mandatory legal charter that validates your commercial operations under the framework of municipal bylaws, public safety acts, and environmental regulations. Whether establishing a retail flagship, launching an FMCG manufacturing plant, opening a specialty clinic, or setting up a cloud kitchen, this comprehensive guide covers the essential requirements every founder must know.
+      {/* Intro Overview */}
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
+          For entrepreneurs launching or scaling a venture in India, securing an official <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is not merely an administrative checkbox—it is a mandatory legal charter that validates your commercial operations under the framework of municipal bylaws, public safety acts, and environmental regulations.
+        </p>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          Whether establishing a retail flagship, launching an FMCG manufacturing plant, opening a specialty clinic, or setting up a cloud kitchen, this comprehensive guide covers the essential requirements every founder must know.
         </p>
       </div>
 
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Founder Compliance Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Key Focus</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Zoning &amp; Fire Safety</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Due Diligence</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">Investor Requirement</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Multi-Year Option</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Up to 3-5 Years</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Section 1: The Entrepreneur's Guide to Trade Licensing */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Rocket className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Why Trade Licensing Must Be on Every Entrepreneur&apos;s Checklist</span>
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Why Trade Licensing Must Be on Every Entrepreneur&apos;s Checklist
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           While company incorporation through the Ministry of Corporate Affairs (MCA) grants an entity legal existence, it does <em>not</em> grant automatic permission to occupy physical commercial real estate and conduct trades. Commercial authorization is exclusively administered by local Urban Local Bodies (ULBs) and Municipal Corporations under their respective Municipal Corporation Acts.
         </p>
 
@@ -77,12 +101,11 @@ export default function ComprehensiveGuideToTradeLicenses2023Page() {
       </section>
 
       {/* Section 2: Core Classifications of Trade Licenses */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Store className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Classification of Trade Licenses Across Sectors</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Classification of Trade Licenses Across Sectors
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Municipal corporations classify commercial operations into statutory categories based on business activity and environmental footprint:
         </p>
 
@@ -130,10 +153,9 @@ export default function ComprehensiveGuideToTradeLicenses2023Page() {
       </section>
 
       {/* Section 3: The Step-by-Step Acquisition Journey */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <FileText className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>The Practical Acquisition Roadmap for Startups</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          The Practical Acquisition Roadmap for Startups
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
@@ -182,10 +204,9 @@ export default function ComprehensiveGuideToTradeLicenses2023Page() {
       </section>
 
       {/* Section 4: Critical Founder Considerations */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Clock className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Validity, Amendments &amp; Life-Cycle Management</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Validity, Amendments &amp; Life-Cycle Management
         </h2>
         <div className="p-5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-3">
           <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -209,10 +230,9 @@ export default function ComprehensiveGuideToTradeLicenses2023Page() {
       </section>
 
       {/* FAQ */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <HelpCircle className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Frequently Asked Questions</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Frequently Asked Questions
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl border border-slate-200 bg-white">

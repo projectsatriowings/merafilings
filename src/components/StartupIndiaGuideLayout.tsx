@@ -13,12 +13,9 @@ import {
   Sparkles,
   ArrowRight,
   FileText,
+  Search,
   MessageCircle,
-  ShieldCheck,
-  Award,
-  Building,
-  Rocket,
-  Users,
+  ChevronRight,
 } from "lucide-react";
 
 export interface StartupIndiaGuideItem {
@@ -59,18 +56,6 @@ export const STARTUP_INDIA_RELATED_GUIDES: StartupIndiaGuideItem[] = [
     href: "/start-up-india/msme-benefits-for-startups-success-path",
     shortTitle: "MSME Benefits for Startups",
   },
-  {
-    slug: "transforming-entrepreneurial-dreams",
-    title: "Start-up India: Transforming Entrepreneurial Dreams",
-    href: "/start-up-india/startup-india-revolutionizing-entrepreneurship",
-    shortTitle: "Transforming Dreams",
-  },
-  {
-    slug: "registration-fees-comprehensive-guide",
-    title: "Start Up India Registration Fees: A Comprehensive Guide",
-    href: "/start-up-india/unlocking-startup-india-scheme-benefits",
-    shortTitle: "Registration Fees Guide",
-  },
 ];
 
 interface StartupIndiaGuideLayoutProps {
@@ -88,8 +73,8 @@ export default function StartupIndiaGuideLayout({
   title,
   breadcrumbLabel,
   metaPublishedDate = "Oct 2026",
-  readingTime = "10 min read",
-  authorName = "Merrafilings Startup Advisory Desk",
+  readingTime = "9 min read",
+  authorName = "Merrafilings Corporate Advisory Team",
   children,
 }: StartupIndiaGuideLayoutProps) {
   const activeGuide = STARTUP_INDIA_RELATED_GUIDES.find((g) => g.slug === currentSlug);
@@ -106,7 +91,7 @@ export default function StartupIndiaGuideLayout({
   };
 
   return (
-    <div className="min-h-screen bg-[#FDFBF9] text-[#111827] flex flex-col font-sans selection:bg-emerald-100 selection:text-emerald-900">
+    <div className="min-h-screen bg-[#FDFBF9] text-[#111827] flex flex-col font-sans selection:bg-purple-100 selection:text-purple-900">
       <Navbar onOpenSearch={() => setSearchOpen(true)} onOpenContact={() => openContact()} />
 
       {/* Main Container */}
@@ -137,172 +122,201 @@ export default function StartupIndiaGuideLayout({
 
         {/* 2-Column Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          {/* Main Article Content Column */}
-          <article className="lg:col-span-8 bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-9 md:p-11 shadow-xs">
-            {/* Header Badge & Title */}
-            <div className="border-b border-slate-100 pb-6 mb-7">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200/70 text-emerald-800 text-xs font-semibold uppercase tracking-wider mb-3.5">
-                <Rocket className="w-3.5 h-3.5 text-emerald-600" />
-                <span>DPIIT Startup India &amp; Venture Recognition</span>
+          {/* Left Column: Article Body */}
+          <article className="lg:col-span-8 bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-10 lg:p-12">
+            {/* Meta Header */}
+            <div className="flex items-center gap-3 sm:gap-4 pb-6 border-b border-slate-100 flex-wrap text-xs text-slate-600">
+              <div className="flex items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-purple-600 to-indigo-600 text-white flex items-center justify-center font-semibold text-xs shadow-xs">
+                  <User className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className="font-medium text-slate-900">{authorName}</span>
+                  <span className="block text-[11px] text-emerald-600 font-normal">
+                    Verified DPIIT &amp; Venture Specialists
+                  </span>
+                </div>
               </div>
-              <h1 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-slate-950 tracking-tight leading-[1.25] sm:leading-tight">
-                {displayTitle}
-              </h1>
-
-              {/* Author & Timestamp Bar */}
-              <div className="flex flex-wrap items-center gap-y-2 gap-x-4 text-xs sm:text-[13px] text-slate-600 font-normal mt-4 pt-3 border-t border-slate-100">
-                <span className="inline-flex items-center gap-1.5 text-slate-900 font-bold">
-                  <User className="w-3.5 h-3.5 text-emerald-600" />
-                  {authorName}
-                </span>
-                <span className="text-slate-300">•</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <Calendar className="w-3.5 h-3.5 text-slate-400" />
-                  Updated: {metaPublishedDate}
-                </span>
-                <span className="text-slate-300">•</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <Clock className="w-3.5 h-3.5 text-slate-400" />
-                  {readingTime}
-                </span>
-                <span className="text-slate-300">•</span>
-                <span className="inline-flex items-center gap-1.5 text-emerald-800 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-200/70">
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-                  DPIIT / Section 80-IAC / GeM Certified
-                </span>
+              <span className="text-slate-300">•</span>
+              <div className="flex items-center gap-1.5">
+                <Calendar className="w-3.5 h-3.5 text-slate-400" />
+                <span>Updated: {metaPublishedDate}</span>
+              </div>
+              <span className="text-slate-300">•</span>
+              <div className="flex items-center gap-1.5">
+                <Clock className="w-3.5 h-3.5 text-slate-400" />
+                <span>{readingTime}</span>
               </div>
             </div>
 
-            {/* Injected Article Body */}
-            <div className="space-y-8 text-slate-900 leading-relaxed font-normal">
+            {/* Main Article Title */}
+            <h1 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-slate-950 tracking-tight mt-6 mb-6 leading-[1.25] sm:leading-tight">
+              {displayTitle}
+            </h1>
+
+            {/* Article Children Content */}
+            <div className="prose prose-slate max-w-none text-slate-900 font-normal text-[14.5px] leading-relaxed space-y-6">
               {children}
             </div>
 
-            {/* End of Article Call to Action */}
-            <div className="mt-12 pt-8 border-t border-slate-100">
-              <div className="p-6 rounded-2xl bg-gradient-to-br from-emerald-50/70 via-slate-50 to-blue-50/40 border border-emerald-200/70 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
-                <div className="space-y-1.5">
-                  <div className="flex items-center gap-2 text-emerald-900 font-semibold text-base">
-                    <Rocket className="w-5 h-5 text-emerald-600" />
-                    <span>Get Your DPIIT Startup India Recognition with Merrafilings</span>
+            {/* Bottom In-Article Consultation Banner */}
+            <div className="mt-12 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#1F1646] via-[#2A1E5C] to-[#401F78] text-white relative overflow-hidden shadow-lg">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl pointer-events-none" />
+              <div className="relative z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div className="space-y-2">
+                  <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 text-emerald-300 text-xs font-medium">
+                    <Sparkles className="w-3.5 h-3.5" />
+                    <span>Free DPIIT Eligibility &amp; Exemption Assessment</span>
                   </div>
-                  <p className="text-xs sm:text-[13px] text-slate-800 font-normal max-w-xl leading-relaxed">
-                    Fast-track your Startup India certificate, unlock 3-year income tax exemption under Section 80-IAC, file Form 2 for angel tax relief, access ₹10,000 Cr Fund of Funds, and claim 80% patent / 50% trademark fee rebates with our expert CA &amp; CS advisory team.
+                  <h3 className="text-xl sm:text-2xl font-normal text-white">
+                    Ready to Secure Your Startup India Recognition?
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-200 font-normal max-w-xl" style={{ color: "#E2E8F0" }}>
+                    Fast-track your DPIIT certificate, claim 3-year Section 80-IAC tax holiday, obtain angel tax exemption, and secure 80% patent / 50% trademark fee subsidies with our corporate legal team.
                   </p>
                 </div>
                 <button
                   type="button"
-                  onClick={() => openContact("Startup India Recognition Application")}
-                  className="px-5 py-3 rounded-xl bg-[#00B074] hover:bg-[#009663] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all whitespace-nowrap cursor-pointer shrink-0"
+                  onClick={() => openContact(`Startup India Advisory - ${displayTitle}`)}
+                  className="px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-medium text-sm shadow-md hover:shadow-xl transition-all duration-200 shrink-0 cursor-pointer flex items-center gap-2 group"
                 >
-                  Apply for DPIIT Recognition →
+                  <span>Apply with Experts</span>
+                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
               </div>
             </div>
           </article>
 
-          {/* Sticky Sidebar Right Column */}
-          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
-            {/* Widget 1: Expert Consultation Card */}
-            <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-2xs">
-              <div className="flex items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  <div className="flex -space-x-2 overflow-hidden">
-                    <div className="w-8 h-8 rounded-full bg-emerald-100 border-2 border-white flex items-center justify-center text-xs font-bold text-emerald-800 shadow-xs">
-                      MT
-                    </div>
-                    <div className="w-8 h-8 rounded-full bg-blue-100 border-2 border-white flex items-center justify-center text-xs font-bold text-blue-800 shadow-xs">
-                      SK
-                    </div>
-                    <div className="w-8 h-8 rounded-full bg-purple-100 border-2 border-white flex items-center justify-center text-xs font-bold text-purple-800 shadow-xs">
-                      AR
-                    </div>
+          {/* Right Column: Clean Sidebar */}
+          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24 self-start h-fit">
+            {/* Widget 1: Consult Experts */}
+            <div
+              onClick={() => openContact("Startup India Expert Consultation")}
+              className="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition-all duration-300 p-5 cursor-pointer group hover:border-[#155EEF]"
+            >
+              <div className="flex items-center gap-4">
+                <div className="flex -space-x-3 overflow-hidden shrink-0">
+                  <img
+                    className="inline-block h-10 w-10 rounded-full ring-2 ring-white object-cover group-hover:scale-105 transition-transform"
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=faces"
+                    alt="Startup Expert 1"
+                  />
+                  <img
+                    className="inline-block h-10 w-10 rounded-full ring-2 ring-white object-cover group-hover:scale-105 transition-transform"
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces"
+                    alt="Startup Expert 2"
+                  />
+                  <img
+                    className="inline-block h-10 w-10 rounded-full ring-2 ring-white object-cover group-hover:scale-105 transition-transform"
+                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop&crop=faces"
+                    alt="Startup Expert 3"
+                  />
+                </div>
+                <div>
+                  <div className="text-[14.5px] font-medium text-slate-800 group-hover:text-[#155EEF] transition-colors">
+                    Consult <span className="text-[#155EEF]">Experts</span>
                   </div>
-                  <div>
-                    <h3 className="text-xs sm:text-[13px] font-semibold text-slate-900 leading-tight">
-                      Consult <span className="text-[#155EEF]">Experts</span>
-                    </h3>
-                    <p className="text-[11px] text-slate-600 font-normal">
-                      Free 15-min assessment call
-                    </p>
+                  <div className="text-[11.5px] text-slate-500 font-normal">
+                    Direct call with DPIIT startup consultants
                   </div>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => openContact("Startup India Expert Consultation")}
-                  className="px-3.5 py-2 min-h-[44px] rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-medium text-xs transition-colors cursor-pointer flex items-center justify-center"
-                >
-                  Connect
-                </button>
               </div>
             </div>
 
-            {/* Widget 2: Related Guides Card (With Emerald Top Border matching Screenshot) */}
-            <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-2xs relative overflow-hidden border-t-[3px] border-t-emerald-500">
-              <div className="flex items-center gap-2 mb-3.5 pb-2 border-b border-slate-100">
-                <FileText className="w-4 h-4 text-emerald-600" />
-                <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-900">
-                  Related Guides
-                </h2>
-              </div>
-              <ul className="space-y-2.5 text-xs sm:text-[13px]">
-                {STARTUP_INDIA_RELATED_GUIDES.map((item) => {
-                  const isActive = item.slug === currentSlug;
-                  return (
-                    <li key={item.slug}>
-                      <Link
-                        href={item.href}
-                        className={`group flex items-start gap-2.5 p-2 rounded-xl transition-all duration-200 ${
-                          isActive
-                            ? "bg-emerald-50 text-emerald-800 font-semibold border border-emerald-200/60 shadow-3xs"
-                            : "text-slate-800 hover:text-emerald-700 hover:bg-slate-50 font-normal"
-                        }`}
-                      >
-                        <span
-                          className={`mt-0.5 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 ${
+            {/* Widget 2: Related Guides (5 guides with active highlight) */}
+            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden border-t-2 border-t-emerald-500">
+              <div className="p-5">
+                <h3 className="font-semibold text-[15px] text-[#0F172A] mb-4 flex items-center justify-between">
+                  <span>Related Guides</span>
+                  <FileText className="w-4 h-4 text-emerald-600" />
+                </h3>
+                <ul className="space-y-2 text-[13px]">
+                  {STARTUP_INDIA_RELATED_GUIDES.map((guide) => {
+                    const isActive = guide.slug === currentSlug;
+                    return (
+                      <li key={guide.slug} className="border-b border-slate-100 pb-2.5 last:border-0 last:pb-0">
+                        <Link
+                          href={guide.href}
+                          className={`flex items-start gap-3 p-2 rounded-xl transition-all duration-200 group ${
                             isActive
-                              ? "text-emerald-600"
-                              : "text-slate-400 group-hover:text-emerald-600"
+                              ? "bg-emerald-50/90 text-emerald-950 font-semibold border-l-2 border-emerald-600 pl-3 shadow-3xs"
+                              : "text-[#1E293B] font-medium hover:text-[#155EEF] hover:bg-[#F0F7FF] hover:pl-2.5"
                           }`}
                         >
-                          →
-                        </span>
-                        <span className="leading-snug">{item.title}</span>
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ul>
+                          <span
+                            className={`shrink-0 text-[14px] leading-tight font-semibold transition-transform duration-200 mt-0.5 ${
+                              isActive
+                                ? "text-emerald-700"
+                                : "text-[#155EEF] group-hover:translate-x-1"
+                            }`}
+                          >
+                            &rarr;
+                          </span>
+                          <span className="leading-snug">{guide.title}</span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
             </div>
 
-            {/* Live Chat with Experts button (matching screenshot badge) */}
-            <div className="pt-2">
+            {/* Widget 3: Quick Tool / Card */}
+            <div className="bg-gradient-to-br from-white to-slate-50 rounded-2xl border border-slate-200/90 p-5 shadow-xs space-y-4">
+              <div className="flex items-center gap-2 text-purple-700 text-xs font-semibold uppercase tracking-wider">
+                <Search className="w-3.5 h-3.5" />
+                <span>Complimentary Advisory</span>
+              </div>
+              <div>
+                <h4 className="text-[15px] font-medium text-slate-900 leading-snug">
+                  Check DPIIT Scheme Eligibility
+                </h4>
+                <p className="text-[12px] text-slate-500 font-normal mt-1">
+                  Assess if your venture qualifies for 3-year Section 80-IAC tax holiday and DPIIT recognition certificate in under 2 minutes.
+                </p>
+              </div>
               <button
                 type="button"
-                onClick={() => openContact("Live Chat regarding Startup India Registration")}
-                className="w-full flex items-center justify-center gap-2.5 py-3.5 px-4 rounded-full bg-gradient-to-r from-[#00D084] to-[#00B074] hover:from-[#00B074] hover:to-[#009663] text-white font-bold text-sm shadow-md shadow-emerald-500/20 hover:shadow-lg hover:shadow-emerald-500/30 transition-all cursor-pointer"
+                onClick={() => openContact("Startup India Scheme Eligibility Assessment")}
+                className="w-full py-2.5 px-4 rounded-xl text-center text-xs font-medium text-white bg-[#155EEF] hover:bg-[#124bbf] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-center gap-1.5"
               >
-                <MessageCircle className="w-4 h-4 fill-white text-[#00B074]" />
-                <span>Live chat with experts</span>
+                <span>Check Eligibility Now</span>
+                <ArrowRight className="w-3.5 h-3.5" />
               </button>
+            </div>
+
+            {/* Widget 4: Live Chat Pill / Floating CTA */}
+            <div
+              onClick={() => openContact("Startup India Live Chat")}
+              className="bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white rounded-2xl p-4 shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer flex items-center justify-between"
+            >
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
+                  <MessageCircle className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <div className="text-sm font-medium leading-tight">Live chat with experts</div>
+                  <div className="text-[11px] text-emerald-100 font-normal">Online &amp; available now</div>
+                </div>
+              </div>
+              <ChevronRight className="w-5 h-5 text-emerald-100" />
             </div>
           </aside>
         </div>
       </main>
 
-      {/* Footer */}
       <Footer />
 
-      {/* Modals */}
+      {/* Search and Contact Modals */}
+      <ServiceSearchModal
+        isOpen={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        onSelectService={(srv) => openContact(srv)}
+      />
       <ContactModal
         isOpen={modalOpen}
         onClose={() => setModalOpen(false)}
         serviceTitle={modalTitle}
-      />
-      <ServiceSearchModal
-        isOpen={searchOpen}
-        onClose={() => setSearchOpen(false)}
-        onSelectService={(service) => openContact(service)}
       />
     </div>
   );

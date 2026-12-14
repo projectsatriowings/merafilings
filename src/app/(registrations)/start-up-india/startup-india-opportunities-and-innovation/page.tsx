@@ -50,26 +50,43 @@ export default function StartupInnovationOpportunitiesPage() {
       authorName="Merrafilings Innovation &amp; Venture Advisory Desk"
     >
       {/* Intro Overview */}
-      <section className="space-y-4">
-        <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
           The Government of India launched <strong className="font-semibold text-slate-900">Start-Up India</strong> as a visionary, nation-building initiative designed to empower ambitious entrepreneurs, democratize access to venture capital, and catalyze massive high-skilled employment. By creating an institutional launchpad where bold ideas can transform into scalable global enterprises, the program has reshaped India&apos;s economic architecture.
         </p>
-        <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-          From harnessing India&apos;s world-class Digital Public Infrastructure (DPI) to leading advancements in clean energy, agritech, artificial intelligence, and spacetech, Start-Up India provides both the financial backing and the regulatory breathing room needed for breakthrough innovation. Below, we examine the program&apos;s foundational pillars, nationwide economic impact, existing market challenges, and explosive emerging opportunities.
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          From harnessing India&apos;s world-class Digital Public Infrastructure (DPI) to leading advancements in clean energy, agritech, artificial intelligence, and spacetech, Start-Up India provides both the financial backing and the regulatory breathing room needed for breakthrough innovation.
         </p>
-      </section>
+      </div>
+
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Innovation &amp; Growth Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Global Ecosystem</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">3rd Largest Globally</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">DPIIT Startups</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">1,20,000+ Recognized</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Public Procurement</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">No EMD / Prior Turnover</strong>
+          </div>
+        </div>
+      </div>
 
       {/* Primary Strategic Objectives */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm">
-            01
-          </div>
-          <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
-            Strategic Objectives of Start-Up India
-          </h2>
-        </div>
-        <p className="text-sm text-slate-600 leading-relaxed">
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Strategic Objectives of Start-Up India
+        </h2>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           The Start-Up India initiative is far more than a set of government policies; it is a holistic, synchronized framework aimed at revolutionizing national enterprise:
         </p>
 

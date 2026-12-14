@@ -34,23 +34,47 @@ export default function TradeLicenseGuideEssentialStepsPage() {
       readingTime="9 min read"
       authorName="Merrafilings Municipal Advisory Desk"
     >
-      {/* Intro Highlight */}
-      <div className="bg-emerald-50/60 border border-emerald-200/80 rounded-2xl p-6 sm:p-7">
-        <p className="text-base sm:text-[17px] text-slate-800 leading-relaxed font-normal">
-          In the contemporary Indian regulatory ecosystem, commercial compliance is the foundational bedrock of sustainable business growth. Among all statutory registrations, securing a <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is arguably the most directly scrutinized by local ground-level authorities. Whether you operate a corner retail outlet, a multi-story showroom, a tech consulting firm, or an industrial packaging facility, holding a valid trade license ensures that your business stands on rock-solid legal ground.
+      {/* Intro Overview */}
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
+          In the contemporary Indian regulatory ecosystem, commercial compliance is the foundational bedrock of sustainable business growth. Among all statutory registrations, securing a <strong className="font-semibold text-slate-900">Municipal Trade License</strong> is arguably the most directly scrutinized by local ground-level authorities.
+        </p>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          Whether you operate a corner retail outlet, a multi-story showroom, a tech consulting firm, or an industrial packaging facility, holding a valid trade license ensures that your business stands on rock-solid legal ground.
         </p>
       </div>
 
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Essential Steps Snapshot</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Mandatory For</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">All Operating Premises</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Key Clearances</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">Zoning, Health &amp; Fire</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Statutory Cycle</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Annual Renewal</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Section 1: What is a Trade License? */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Building className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>What Exactly is a Trade License?</span>
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          What Exactly is a Trade License?
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           A Trade License is an official certificate issued by the local governing urban body—such as the Municipal Corporation or Municipality—granting permission to an individual or corporate body to execute specific commercial activities within a demarcated civic jurisdiction.
         </p>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           It is critical to understand what a trade license is <em>not</em>: It does <strong>not</strong> confer property ownership rights, nor does it guarantee exemption from state or central taxation (like GST or Income Tax). Its sole statutory objective is to regulate business locations so that they adhere to public safety, fire prevention, environmental zoning, and disease control protocols established under municipal bylaws.
         </p>
 
@@ -71,12 +95,11 @@ export default function TradeLicenseGuideEssentialStepsPage() {
       </section>
 
       {/* Section 2: Why is a Trade License Crucial for Business Continuity? */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Scale className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Why is a Trade License Legally Mandatory?</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Why is a Trade License Legally Mandatory?
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Operating a commercial venue without obtaining this municipal certificate carries severe legal and operational ramifications:
         </p>
 
@@ -104,12 +127,11 @@ export default function TradeLicenseGuideEssentialStepsPage() {
       </section>
 
       {/* Section 3: Statutory Classifications / Types of Trade Licenses */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Store className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Types of Trade Licenses in India</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Types of Trade Licenses in India
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Depending on your industry and municipal bylaw schedule, licenses are categorized into distinct classes:
         </p>
 
@@ -177,12 +199,11 @@ export default function TradeLicenseGuideEssentialStepsPage() {
       </section>
 
       {/* Section 4: How to Apply for a Trade License Online */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <FileText className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>How to Apply: The Core Application Journey</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          How to Apply: The Core Application Journey
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Most urban civic bodies across India have migrated trade licensing services to digital single-window portals (such as e-Nagar Palika, MCD Online, BBMP e-Khata &amp; Trade Portal, or GCC Licensing). The standard filing workflow includes:
         </p>
 
@@ -210,7 +231,7 @@ export default function TradeLicenseGuideEssentialStepsPage() {
 
       {/* Section 5: Key Responsibilities for License Holders */}
       <section className="p-6 rounded-2xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200/80 space-y-3">
-        <h3 className="font-bold text-base text-slate-900 flex items-center gap-2">
+        <h3 className="font-semibold text-base text-slate-900 flex items-center gap-2">
           <Clock className="w-5 h-5 text-emerald-600" />
           <span>Key Responsibilities for Active License Holders</span>
         </h3>
@@ -231,10 +252,9 @@ export default function TradeLicenseGuideEssentialStepsPage() {
       </section>
 
       {/* FAQ */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <HelpCircle className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Frequently Asked Questions</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Frequently Asked Questions
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl border border-slate-200 bg-white">

@@ -34,20 +34,44 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       readingTime="8 min read"
       authorName="Merrafilings Municipal Advisory Desk"
     >
-      {/* Intro Box */}
-      <div className="bg-emerald-50/60 border border-emerald-200/80 rounded-2xl p-6 sm:p-7">
-        <p className="text-base sm:text-[17px] text-slate-800 leading-relaxed font-normal">
-          Acquiring an official <strong className="font-semibold text-slate-900">Trade License</strong> is a mandatory, non-negotiable compliance requirement for every commercial enterprise operating in urban or semi-urban India. Issued by the local municipal body, it serves as statutory verification that your business operations meet civic hygiene, fire prevention, environmental safety, and master zoning standards. This comprehensive guide outlines the strategic business benefits, documentation protocols, and key statutory obligations associated with holding a trade license.
+      {/* Intro Overview */}
+      <div className="space-y-4">
+        <p className="text-[15px] leading-relaxed text-slate-700">
+          Acquiring an official <strong className="font-semibold text-slate-900">Trade License</strong> is a mandatory, non-negotiable compliance requirement for every commercial enterprise operating in urban or semi-urban India. Issued by the local municipal body, it serves as statutory verification that your business operations meet civic hygiene, fire prevention, environmental safety, and master zoning standards.
+        </p>
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
+          This comprehensive guide outlines the strategic business benefits, documentation protocols, and key statutory obligations associated with holding a trade license.
         </p>
       </div>
 
+      {/* Quick Summary Highlights Box */}
+      <div className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-indigo-50/70 via-white to-purple-50/50 border border-indigo-100/90 shadow-2xs">
+        <div className="flex items-center gap-2 text-indigo-900 font-medium text-sm mb-3">
+          <Sparkles className="w-4 h-4 text-indigo-600" />
+          <span>Key Guide Highlights</span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-normal text-slate-900">
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Applicability</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">Retail, Food, Mfg &amp; Services</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Primary Benefit</span>
+            <strong className="font-semibold text-emerald-600 text-[13px]">Legitimacy &amp; Banking Access</strong>
+          </div>
+          <div className="p-3 bg-white rounded-xl border border-indigo-50 shadow-3xs">
+            <span className="block text-slate-400 text-[11px] mb-1">Grace Window</span>
+            <strong className="font-semibold text-slate-900 text-[13px]">30 Days Pre-Expiry</strong>
+          </div>
+        </div>
+      </div>
+
       {/* Section 1: Core Features of a Trade License */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Building className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Core Features of an Official Trade License</span>
+      <section className="space-y-4 pt-6 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Core Features of an Official Trade License
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           A Trade License acts as an operational charter granted under the relevant state Municipal Corporation Act (such as the MMC Act 1888 in Maharashtra, KMC Act 1976 in Karnataka, or DMC Act 1957 in Delhi). Its core characteristics include:
         </p>
 
@@ -74,12 +98,11 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       </section>
 
       {/* Section 2: Tangible Strategic Benefits for Businesses */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <TrendingUp className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Why Businesses Need a Trade License: Strategic Benefits</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Why Businesses Need a Trade License: Strategic Benefits
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           Beyond simply avoiding fines, maintaining an active municipal license delivers tangible competitive advantages:
         </p>
 
@@ -127,10 +150,9 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       </section>
 
       {/* Section 3: The 6-Step Acquisition Roadmap */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <FileText className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Standardized Procedure to Obtain a Trade License</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Standardized Procedure to Obtain a Trade License
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3">
@@ -179,12 +201,11 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       </section>
 
       {/* Section 4: License Validity & Renewal Rules */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <Clock className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Validity Periods &amp; Timely Renewal Protocols</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Validity Periods &amp; Timely Renewal Protocols
         </h2>
-        <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p className="text-[14.5px] leading-relaxed text-slate-600 font-normal">
           In most Indian states, trade licenses are valid for a single financial year (expiring on March 31). However, certain progressive municipalities (e.g., in Maharashtra, Gujarat, and Tamil Nadu) offer multi-year options of up to 3 to 5 years upon upfront fee payment.
         </p>
         <div className="p-5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-2">
@@ -196,21 +217,20 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       </section>
 
       {/* Section 5: Common Challenges Faced by Businesses */}
-      <section className="space-y-4">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <AlertTriangle className="w-6 h-6 text-amber-500 shrink-0" />
-          <span>Navigating Bureaucratic Challenges with Merrafilings</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Navigating Bureaucratic Challenges with Merrafilings
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 className="font-semibold text-xs text-slate-900 uppercase tracking-wide mb-1">Complex Local Bylaws</h3>
             <p className="text-xs text-slate-600">Every city maintains distinct schedules and inspection criteria. Merrafilings specialists ensure accurate categorization.</p>
           </div>
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 className="font-semibold text-xs text-slate-900 uppercase tracking-wide mb-1">Document Deficiencies</h3>
             <p className="text-xs text-slate-600">Minor mismatches between rent deeds and khata certificates trigger rejections. We audit documents prior to submission.</p>
           </div>
-          <div className="p-4 rounded-xl bg-amber-50/60 border border-amber-200/80">
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
             <h3 className="font-semibold text-xs text-slate-900 uppercase tracking-wide mb-1">Inspection Delays</h3>
             <p className="text-xs text-slate-600">Our ground liaison team coordinates with ward sanitary officers for rapid scheduling and faster certificate release.</p>
           </div>
@@ -218,10 +238,9 @@ export default function UnderstandingTradeLicenseEssentialGuidePage() {
       </section>
 
       {/* FAQ */}
-      <section className="space-y-4 pt-4 border-t border-slate-100">
-        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2.5">
-          <HelpCircle className="w-6 h-6 text-emerald-600 shrink-0" />
-          <span>Frequently Asked Questions</span>
+      <section className="space-y-4 pt-8 border-t border-slate-100">
+        <h2 className="text-xl sm:text-2xl font-normal text-[#1F1646] tracking-tight">
+          Frequently Asked Questions
         </h2>
         <div className="space-y-3">
           <div className="p-4 rounded-xl border border-slate-200 bg-white">
